@@ -22,7 +22,7 @@ Jiang Peng, Zelin Liu, Tongtong Cheng, Penglin Dai, <strong>Chunhui Liu</strong>
 In <em><strong>IEEE Transactions on Consumer Electronics (TCE)</strong></em>, 2026<br/>
 
 ![eAI+](https://img.shields.io/badge/eAI%2B-blue.svg)
-[EdgeVLR: Latency-Aware Routing for VLM Inference in Collaborative Edge Computing]()<br/>
+EdgeVLR: Latency-Aware Routing for VLM Inference in Collaborative Edge Computing<br/>
 Xiaoming Shen, Jiannong Cao, Mingjin Zhang*, <strong>Chunhui Liu\*</strong>, Hongbo Liu<br/>
 In <em><strong>IEEE 23rd International Conference on Mobile Ad Hoc and Smart Systems (MASS)</strong></em>, 2026 (Invited Paper)<br/>
 
@@ -37,7 +37,7 @@ Jiaxin Li, Kai Liu*, <strong>Chunhui Liu</strong>, Yantao Li<br/>
 In <em><strong>2026 International Joint Conference on Neural Networks (IJCNN)</strong></em>, 2026<br/>
 
 ![PERCEPTION](https://img.shields.io/badge/PERCEPTION-blue.svg) ![CCF A](https://img.shields.io/badge/CCF-A-3B82F6.svg)
-[BEV-CAR: Enhancing Monocular Bird’s Eye View Segmentation with Context-Aware Rasterization]()<br/> 
+[BEV-CAR: Enhancing Monocular Bird’s Eye View Segmentation with Context-Aware Rasterization](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_BEV-CAR_Enhancing_Monocular_Birds_Eye_View_Segmentation_with_Context-Aware_Rasterization_CVPR_2026_paper.html)<br/>
 Yixin Xiong, Ke Wang, Tongtong Cheng, <strong>Chunhui Liu\*</strong>, Kai Liu*<br/>
 In <em><strong>2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</strong></em>, 2026<br/>
 

@@ -19,7 +19,7 @@ Currently, I am working on Cooperative Edge Intelligence (eAI+), Embodied Intell
 
 I am open to academic collaborations and welcome discussions concerning potential research partnerships.
 
-Email: [chunhui.liu@polyu.edu.hk](chunhui.liu@polyu.edu.hk), [lch970302@gmail.com](lch970302@gmail.com) or <del><a href="mailto:chhliu0302@cqu.edu.cn">chhliu0302@cqu.edu.cn</a></del>.
+Email: [chunhui.liu@polyu.edu.hk](mailto:chunhui.liu@polyu.edu.hk), [lch970302@gmail.com](mailto:lch970302@gmail.com) or <del><a href="mailto:chhliu0302@cqu.edu.cn">chhliu0302@cqu.edu.cn</a></del>.
 
 ---
 
