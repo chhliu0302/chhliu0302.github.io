@@ -189,7 +189,7 @@ exclude:
   - README
   - tmp
   - vendor
-  # Keep template examples in the repository without publishing them.
+  # Retain template sources and sample assets for reference, but exclude them from the site.
   - _pages/archive-layout-with-content.md
   - _pages/category-archive.html
   - _pages/collection-archive.html
