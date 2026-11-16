@@ -32,7 +32,7 @@ Yixin Xiong, Tongtong Cheng, <strong>Chunhui Liu</strong>, Guozhi Yan, Ke Wang, 
 In <em><strong>IEEE Transactions on Consumer Electronics (TCE)</strong></em>, 2026<br/>
 
 ![PERCEPTION](https://img.shields.io/badge/PERCEPTION-blue.svg)
-[Self-Distilled Spatiotemporal Mamba Model for Efficient Video Prediction](http://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype114/S253y-ijcnn_pap4923s2.pdf)<br/>
+[Self-Distilled Spatiotemporal Mamba Model for Efficient Video Prediction](https://ieeexplore.ieee.org/document/11729100)<br/>
 Jiaxin Li, Kai Liu*, <strong>Chunhui Liu</strong>, Yantao Li<br/>
 In <em><strong>2026 International Joint Conference on Neural Networks (IJCNN)</strong></em>, 2026<br/>
 
