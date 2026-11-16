@@ -12,7 +12,9 @@ redirect_from:
 Professional Experience
 ---
 
-* 2025.10 – , Postdoctoral Fellow, Department of Computing, The Hong Kong Polytechnic University. Advisor: Prof. [Jiannong Cao](https://www4.comp.polyu.edu.hk/~csjcao/)
+* 2026.11 – Present, Research Assistant Professor, Department of Computing and Institute for Higher Education Research and Development, The Hong Kong Polytechnic University.
+
+* 2025.10 – 2026.11, Postdoctoral Fellow, Department of Computing, The Hong Kong Polytechnic University. Advisor: Prof. [Jiannong Cao](https://www4.comp.polyu.edu.hk/~csjcao/)
 
 ---
 

@@ -9,8 +9,9 @@ redirect_from:
 
 ---
 
-I am currently a postdoctoral fellow at [IMCL](https://www4.comp.polyu.edu.hk/~labimcl/index.html) at The Hong Kong Polytechnic University, advised by Prof. [Jiannong Cao](https://www4.comp.polyu.edu.hk/~csjcao/).
-Prior to that, I received my Ph.D. degree from [Chongqing University](https://www.cqu.edu.cn/), where I was advised by Prof. [Kai Liu](https://eie.cqu.edu.cn/info/1204/1175.htm).
+I am currently a Research Assistant Professor in the [Department of Computing (COMP)](https://www.polyu.edu.hk/comp/) and the [Institute for Higher Education Research and Development (IHERD)](https://www.polyu.edu.hk/iherd/) at The Hong Kong Polytechnic University.
+Previously, I was a postdoctoral fellow at [IMCL](https://www4.comp.polyu.edu.hk/~labimcl/index.html), The Hong Kong Polytechnic University, advised by Prof. [Jiannong Cao](https://www4.comp.polyu.edu.hk/~csjcao/).
+I received my Ph.D. degree from [Chongqing University](https://www.cqu.edu.cn/), where I was advised by Prof. [Kai Liu](https://eie.cqu.edu.cn/info/1204/1175.htm).
 I am a member of IEEE and ACM.
 
 My research interests include edge intelligence, mobile computing and vehicular networks.
@@ -25,6 +26,8 @@ Email: [chunhui.liu@polyu.edu.hk](mailto:chunhui.liu@polyu.edu.hk), [lch970302@g
 
 News
 ======
+* [Nov. 16, 2026] 🎉 I have started my new role as a Research Assistant Professor in the [Department of Computing (COMP)](https://www.polyu.edu.hk/comp/) and the [Institute for Higher Education Research and Development (IHERD)](https://www.polyu.edu.hk/iherd/) at The Hong Kong Polytechnic University.
+
 * [Sep. 2026] 🚀 Our paper, *A Stackelberg Game-based Framework for Dynamic DNN Partitioning and Collaborative Inference in Vehicular Edge Computing*, has been published online in IEEE Transactions on Mobile Computing (TMC), congratulations to Junjie! 🎉
 
 * [Aug. 2026] 🚀 Our paper, *Knowledge Distillation-Driven Communication-Efficient Collaborative Perception for Autonomous Driving*, has been published in IEEE Transactions on Consumer Electronics (TCE), congratulations to Jiang! 🎉
