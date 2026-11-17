@@ -22,4 +22,4 @@ Education
 ---
 
 * 2021.09 – 2025.06, Ph.D. in Computer Science and Engineering, Chongqing University, China. Advisor: Prof. [Kai Liu](https://eie.cqu.edu.cn/info/1204/1175.htm)
-* 2015.09 – 2019.06, B.S. in Internet of Things Engineering, Chongqing University, China
+* 2015.09 – 2019.06, B.Eng. in Internet of Things Engineering, Chongqing University, China

@@ -16,7 +16,7 @@ I am a member of IEEE and ACM.
 
 My research interests include edge intelligence, mobile computing and vehicular networks.
 My past work mainly focused on the communication-computation collaboration for cooperative inference and perception in vehicular edge intelligence. 
-Currently, I am working on Cooperative Edge Intelligence (eAI+), Embodied Intelligence and Internet of Vehicles.
+Currently, I am working on Collaborative Edge Intelligence (eAI+), Embodied Intelligence and Internet of Vehicles.
 
 I am open to academic collaborations and welcome discussions concerning potential research partnerships.
 
