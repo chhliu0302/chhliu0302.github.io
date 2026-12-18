@@ -32,6 +32,8 @@ News
 
 * [Nov. 16, 2026] 🎉 I have started my new role as a Research Assistant Professor in the [Department of Computing (COMP)](https://www.polyu.edu.hk/comp/) and the [Institute for Higher Education Research and Development (IHERD)](https://www.polyu.edu.hk/iherd/) at The Hong Kong Polytechnic University.
 
+* [Nov. 2026] 🚀 Our survey paper, *Edge Intelligence for Internet of Vehicles: A Survey*, published in IEEE Transactions on Consumer Electronics (TCE), has been recognized as an 🏅 **ESI Highly Cited Paper** for **14** consecutive months! 🎉
+
 * [Sep. 2026] 🚀 Our paper, *A Stackelberg Game-based Framework for Dynamic DNN Partitioning and Collaborative Inference in Vehicular Edge Computing*, has been published online in IEEE Transactions on Mobile Computing (TMC), congratulations to Junjie! 🎉
 
 * [Aug. 2026] 🚀 Our paper, *Knowledge Distillation-Driven Communication-Efficient Collaborative Perception for Autonomous Driving*, has been published in IEEE Transactions on Consumer Electronics (TCE), congratulations to Jiang! 🎉
@@ -39,6 +41,8 @@ News
 * [Aug. 2026] 🚀 Our paper, *EdgeVLR: Latency-Aware Routing for VLM Inference in Collaborative Edge Computing*, has been accepted as an <strong>invited paper</strong> at the 2026 IEEE 23rd International Conference on Mobile Ad Hoc and Smart Systems (MASS), congratulations to Xiaoming! 🎉
 
 * [Jul. 2026] 🚀 Our paper, *DCBEV: A Depth-Centric Framework for Monocular BEV Segmentation in Intelligent Vehicles and Robots*, has been published in IEEE Transactions on Consumer Electronics (TCE), congratulations to Yixin! 🎉
+
+* [May 2026] 🚀 Our paper, *Toward Reliable DNN-based Task Partitioning and Offloading in Vehicular Edge Computing*, published in IEEE Transactions on Consumer Electronics (TCE), reached **22** consecutive months as an 🏅 **ESI Highly Cited Paper**! 🎉
 
 * [Apr. 2026] 📢 We will organize the [1st International Workshop on Distributed and Secure Embodied Intelligence for Smart City Applications (DSEI 2026)](https://ieee-mass26.github.io/DSEI2026/), co-located with the 23rd IEEE International Conference on Mobile Ad-Hoc and Smart Systems (IEEE MASS 2026), at The Hong Kong Polytechnic University, Hong Kong SAR, China, October 21–23, 2026. Welcome to submit! 🎉
 
@@ -53,10 +57,6 @@ News
 * [Dec. 2025] 🚀 Our paper, *To Optimize Edge-Intelligent Cooperative Perception in Heterogeneous Vehicular Networks*, has been accepted at IEEE Transactions on Mobile Computing (TMC), congratulations to Guozhi! 🎉
 
 * [Dec. 2025] 🚀 Our paper, *Optimizing Real-time Cooperative Perception with Adaptive Model Pruning and Bandwidth Allocation*, has been accepted at 2026 IEEE International Conference on Computer Communications (INFOCOM), congratulations to Guozhi! 🎉
-
-* [Nov. 2026] 🚀 Our survey paper, *Edge Intelligence for Internet of Vehicles: A Survey*, published in IEEE Transactions on Consumer Electronics (TCE), has been recognized as an 🏅 **ESI Highly Cited Paper** for **14** consecutive months! 🎉
-
-* [May 2026] 🚀 Our paper, *Toward Reliable DNN-based Task Partitioning and Offloading in Vehicular Edge Computing*, published in IEEE Transactions on Consumer Electronics (TCE), reached **22** consecutive months as an 🏅 **ESI Highly Cited Paper**! 🎉
 
 * [Oct. 2025] 🏆 Our paper, *Toward Reliable DNN-based Task Partitioning and Offloading in Vehicular Edge Computing*, published in IEEE Transactions on Consumer Electronics (TCE), has been awarded **First Place** in the 2025 IEEE TCE Forum Prize (winning rate <0.12%, 1/901)! 🎉
 
