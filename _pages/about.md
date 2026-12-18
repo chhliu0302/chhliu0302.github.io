@@ -26,6 +26,10 @@ Email: [chunhui.liu@polyu.edu.hk](mailto:chunhui.liu@polyu.edu.hk), [lch970302@g
 
 News
 ======
+* [Dec. 17, 2026] 🚀 Our paper, *STEM: Selective Temporal Evidence Memory for Online Vectorized HD Mapping*, has been accepted at the International Conference on Learning Representations (ICLR 2027). Congratulations to Yixin! 🎉
+
+* [Dec. 14, 2026] 🚀 Our paper, *Enabling Real-Time Collaborative Perception in Heterogeneous VANETs with Selective Data Sharing and Task Computing*, has been published online in IEEE Transactions on Mobile Computing (TMC). 🎉
+
 * [Nov. 16, 2026] 🎉 I have started my new role as a Research Assistant Professor in the [Department of Computing (COMP)](https://www.polyu.edu.hk/comp/) and the [Institute for Higher Education Research and Development (IHERD)](https://www.polyu.edu.hk/iherd/) at The Hong Kong Polytechnic University.
 
 * [Sep. 2026] 🚀 Our paper, *A Stackelberg Game-based Framework for Dynamic DNN Partitioning and Collaborative Inference in Vehicular Edge Computing*, has been published online in IEEE Transactions on Mobile Computing (TMC), congratulations to Junjie! 🎉

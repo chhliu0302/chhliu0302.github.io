@@ -11,6 +11,16 @@ The \* sign stands for corresponding author.
 <!-- The * sign stands for co-first authors (equal contribution). -->
 
 ---
+![PERCEPTION](https://img.shields.io/badge/PERCEPTION-blue.svg) ![CCF A](https://img.shields.io/badge/CCF-A-3B82F6.svg)
+[STEM: Selective Temporal Evidence Memory for Online Vectorized HD Mapping](https://openreview.net/forum?id=Rj07kKWCZU)<br/>
+Yixin Xiong, Kai Liu\*, <strong>Chunhui Liu</strong>, Tongtong Cheng, Na Zhao\*<br/>
+In <em><strong>International Conference on Learning Representations (ICLR)</strong></em>, 2027 (Accepted)<br/>
+
+![COOPERATIVE PERCEPTION](https://img.shields.io/badge/COOPERATIVE%20PERCEPTION-blue.svg) ![CCF A](https://img.shields.io/badge/CCF-A-3B82F6.svg)
+[Enabling Real-Time Collaborative Perception in Heterogeneous VANETs with Selective Data Sharing and Task Computing](https://ieeexplore.ieee.org/document/11844074)<br/>
+<strong>Chunhui Liu</strong>, Kai Liu\*, Guozhi Yan, Hualing Ren, Jiannong Cao<br/>
+In <em><strong>IEEE Transactions on Mobile Computing (TMC)</strong></em>, 2026<br/>
+
 ![COOPERATIVE INFERENCE](https://img.shields.io/badge/COOPERATIVE%20INFERENCE-blue.svg) ![CCF A](https://img.shields.io/badge/CCF-A-3B82F6.svg)
 [A Stackelberg Game-based Framework for Dynamic DNN Partitioning and Collaborative Inference in Vehicular Edge Computing](https://ieeexplore.ieee.org/document/11710319)<br/>
 Junjie Shen, Kai Liu*, Guozhi Yan, <strong>Chunhui Liu\*</strong>, Haizhou Bi<br/>
